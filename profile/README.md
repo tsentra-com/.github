@@ -1,4 +1,4 @@
-![Tsentra — Tools for everyday work.](https://raw.githubusercontent.com/tsentra-com/.github/main/profile/assets/pusar.png)
+![Tsentra — Tools for everyday work.](https://raw.githubusercontent.com/tsentra-com/.github/main/profile/assets/pusar.png?v=2)
 
 ## What we build
 

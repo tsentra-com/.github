@@ -1,15 +1,20 @@
-![Tsentra](https://raw.githubusercontent.com/tsentra-com/.github/main/profile/assets/tsentra.png)
+![Tsentra — Tools for everyday work.](https://raw.githubusercontent.com/tsentra-com/.github/main/profile/assets/pusar.png)
 
-## Software, tools, and infrastructure
+## What we build
 
-At Tsentra, we build software for everyday tasks and tools for the people who write it. We also work on the infrastructure that keeps those applications running as usage grows.
+At Tsentra, we work on both sides of an application, from the interface people use to the services that keep it running.
 
-### What guides our work
+- **Everyday apps** that help people keep track of routine tasks and pick up where they left off.
+- **Developer tools** that automate repetitive edits while keeping each change easy to review and undo.
+- **Infrastructure** that keeps applications responsive as traffic grows and helps them recover when connections fail.
 
-- **Clarity.** A good interface makes the next step obvious, especially when something goes wrong.
-- **Control.** Developer tools should make repetitive work faster while keeping changes easy to review and undo.
-- **Reliability.** We design for the moments when a request times out, a connection drops, or traffic spikes.
+### How we work
 
-### Behind the mark
+We ask three questions before shipping a change. Is the next step clear? Can someone undo a mistake? What happens if the network drops halfway through?
 
-We call our symbol **Pusar**. Three green curves turn toward a single gold triangle, bringing applications, developer tools, and infrastructure together around the people who use them.
+<details>
+<summary>Why we call our symbol Pusar</summary>
+
+Three green curves turn toward a single gold triangle. Each curve represents one part of our work. At the center is the person using it.
+
+</details>

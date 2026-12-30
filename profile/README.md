@@ -1,20 +1,43 @@
-![Tsentra — Tools for everyday work.](https://raw.githubusercontent.com/tsentra-com/.github/main/profile/assets/pusar.png?v=2)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tsentra-com/.github/main/profile/assets/pusar-night.svg">
+  <img src="https://raw.githubusercontent.com/tsentra-com/.github/main/profile/assets/pusar-day.svg" width="100%" alt="Tsentra">
+</picture>
+
+<p align="center"><strong>Simple by design. Reliable by default.</strong></p>
 
 ## What we build
 
-At Tsentra, we work on both sides of an application, from the interface people use to the services that keep it running.
+<img src="https://raw.githubusercontent.com/tsentra-com/.github/main/profile/assets/apps.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp; **Applications**  
+We build everyday apps that help people track tasks and pick up where they left off.
 
-- **Everyday apps** that help people keep track of routine tasks and pick up where they left off.
-- **Developer tools** that automate repetitive edits while keeping each change easy to review and undo.
-- **Infrastructure** that keeps applications responsive as traffic grows and helps them recover when connections fail.
+<img src="https://raw.githubusercontent.com/tsentra-com/.github/main/profile/assets/tools.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp; **Developer tools**  
+We automate repetitive edits so developers can focus on reviewing the changes.
 
-### How we work
+<img src="https://raw.githubusercontent.com/tsentra-com/.github/main/profile/assets/infra.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp; **Infrastructure**  
+We build services that stay responsive as traffic grows and recover when connections drop.
 
-We ask three questions before shipping a change. Is the next step clear? Can someone undo a mistake? What happens if the network drops halfway through?
+## Engineering principles
+
+**01 · Clarity first**  
+Make the next step clear, especially when something goes wrong.
+
+**02 · Control stays with you**  
+Show what changed and make it easy to undo.
+
+**03 · Design for failure**  
+Keep work intact when a request times out or a connection drops.
 
 <details>
-<summary>Why we call our symbol Pusar</summary>
+<summary>The story behind Pusar</summary>
 
-Three green curves turn toward a single gold triangle. Each curve represents one part of our work. At the center is the person using it.
+![The Pusar symbol grows from one green curve to three around a gold triangle.](https://raw.githubusercontent.com/tsentra-com/.github/main/profile/assets/pusar-steps.svg)
+
+- **Three curves** represent applications, developer tools, and infrastructure.
+- **One center** places the person using our software at the heart of all three.
+- **Continuous motion** reflects how we keep improving the work.
 
 </details>
+
+---
+
+<p align="center"><strong>Tsentra</strong> · Built in Indonesia</p>
